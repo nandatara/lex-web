@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Lexicon · English ↔ French, German, Spanish, Russian</title>
+<meta name="description" content="Bilingual dictionaries English ↔ French, German, Spanish and Russian, from Wiktionary: meanings, examples, pronunciation, and every inflected form.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;1,400&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="bar">
+  <a class="brand" href="#" title="Home">Lexicon</a>
+  <div class="searchwrap">
+    <div class="search">
+      <input id="q" type="search" autocomplete="off" spellcheck="false" autocapitalize="off" placeholder="Search" aria-label="Search for a word" aria-autocomplete="list" aria-controls="sugg">
+    </div>
+    <ul id="sugg" class="sugg" role="listbox" hidden></ul>
+  </div>
+  <div class="pair">
+    <div class="langs" role="group" aria-label="Language">
+      <button type="button" data-l="fr" title="French">FR</button><button type="button" data-l="de" title="German">DE</button><button type="button" data-l="es" title="Spanish">ES</button><button type="button" data-l="ru" title="Russian">RU</button>
+    </div>
+    <button type="button" id="dir" class="dir" title="Change direction"></button>
+  </div>
+</header>
+<main id="main" class="main" tabindex="-1"></main>
+<footer class="foot">Data: the English <a href="https://en.wiktionary.org/" target="_blank" rel="noopener">Wiktionary</a>, extracted by
+  <a href="https://kaikki.org/" target="_blank" rel="noopener">Wiktextract</a> (Ylonen, LREC 2022); licensed CC BY-SA 3.0 and GFDL.
+  <span id="built"></span></footer>
+<script type="module" src="app.js"></script>
+</body>
+</html>
